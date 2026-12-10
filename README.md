@@ -1,23 +1,56 @@
 # PurchasePilot
 
-PurchasePilot turns receipts into a searchable purchase history. Scan a paper receipt or import a confirmation email, review the purchase details, and track spending, return deadlines, and warranties on your Windows PC.
+Save a receipt while you have it, then find it again when you need to return an item, check a refund, or use a warranty. PurchasePilot keeps your purchase history in a local account on your Windows PC.
 
-**[Download PurchasePilot for Windows](https://github.com/nate-masse/PurchasePilot/releases/latest)**
+**[Download PurchasePilot for Windows x64](https://github.com/nate-masse/PurchasePilot/releases/latest)** · Under **Assets**, choose the setup executable. Run it, open PurchasePilot from the Start menu, and create a local account.
 
-Under **Assets**, download the x64 setup executable. Run the installer, open PurchasePilot from the Start menu, and create a local account. The installer supports 64-bit Windows PCs with Intel or AMD processors.
+![PurchasePilot dashboard showing sample purchases, a pending refund, a monthly budget, and upcoming deadlines](screenshots/overview.png)
 
-## Inside the app
+## From receipt to purchase history
 
-- Capture receipts with a camera, upload an image, or import a saved receipt email.
-- Review spending by category and set monthly budget limits.
-- Keep return deadlines, refund status, warranty dates, and policy documents alongside each purchase.
+Choose **Add Receipt** to scan with your camera, upload a photo or PDF, import an email, or enter a purchase manually. Camera capture supports automatic cropping. Review the suggested purchase details before saving. The **Receipt Library** keeps original files alongside linked purchases and protection plans.
 
-## Screenshots
+The **Purchases** view lets you search, filter, sort by purchase date or amount, review totals, and edit records.
 
-These screenshots show an earlier build with sample purchases.
+![Add Receipt options in PurchasePilot](screenshots/receipts.png)
 
-![Overview with recent purchases, upcoming return deadlines, and spending by category](screenshots/overview.png)
+![Compact purchase history with sample records](screenshots/purchases.png)
 
-![Purchase history with receipt search and category filters](screenshots/purchases.png)
+## Gmail receipt import
 
-Built by Nate Masse and Arshaq Ahmed with Electron, Node.js, and SQLite for EGR 404, Building Tools with Generative AI.
+Use the Chrome shortcut to send a purchase email from Gmail. For automatic import, open **Settings → Gmail & data**, configure a Google Desktop OAuth client, and connect Gmail with read-only access. Automatic sync checks for new purchase mail while you are signed in. You can also import a saved .eml file directly.
+
+## Spending and budgets
+
+The dashboard brings spending trends, recent purchases, approaching deadlines, and pending refunds into one view. Open a summary card to see the underlying records. Set an overall spending limit or individual category limits for a day, week, month, quarter, half-year, year, or custom date range. Choose which purchases count and see when spending exceeds a limit.
+
+![Budget view with sample spending and category limits](screenshots/budgets.png)
+
+## Returns, refunds, and coverage
+
+- **Returns & Refunds** tracks return windows and shows which refunds are pending or received.
+- **Warranties** tracks coverage end dates. Import protection-plan documents and link them to purchases.
+- **Cards & Policies** keeps card benefits and policy PDFs available when reviewing purchase protection or coverage.
+
+<details>
+<summary>View returns, warranties, and card policies</summary>
+
+![Returns and upcoming deadlines](screenshots/returns.png)
+
+![Warranty tracking and protection plans](screenshots/warranties.png)
+
+![Cards and policy document library](screenshots/policies.png)
+
+</details>
+
+## Ask Scout
+
+Open the pilot-cap button to ask about purchases, attach a receipt or policy document, or dictate a question. Scout can help find a purchase, review an attachment, or prepare purchase and budget forms for review. Scout uses an online service for messages, submitted attachments, and dictated audio.
+
+![Ask Scout open alongside the dashboard](screenshots/scout.png)
+
+## Account, data, and preferences
+
+Enable authenticator-based two-step verification, export purchase records as JSON, or back up and restore purchases, receipt files, budgets, plans, and settings. Customize the startup view, purchase defaults, text size, contrast, and motion in **Settings**.
+
+Built by Nate Masse and Arshaq Ahmed with Electron, Node.js, and SQLite for EGR 404, Building Tools with Generative AI. Screenshots use fictional purchases.
