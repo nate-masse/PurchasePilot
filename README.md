@@ -4,6 +4,8 @@ Save a receipt while you have it, then find it again when you need to return an 
 
 **[Download PurchasePilot for Windows x64](https://github.com/nate-masse/PurchasePilot/releases/latest)** · Under **Assets**, choose the setup executable. Run it, open PurchasePilot from the Start menu, and create a local account.
 
+**Windows SmartScreen:** The current installer is unsigned, so Windows may display a “Windows protected your PC” warning if it does not recognize the download.
+
 ![PurchasePilot dashboard showing sample purchases, a pending refund, a monthly budget, and upcoming deadlines](screenshots/overview.png)
 
 ## From receipt to purchase history
