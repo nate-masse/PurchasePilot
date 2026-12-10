@@ -18,7 +18,11 @@ The **Purchases** view lets you search, filter, sort by purchase date or amount,
 
 ## Gmail receipt import
 
-Use the Chrome shortcut to send a purchase email from Gmail. For automatic import, open **Settings → Gmail & data**, configure a Google Desktop OAuth client, and connect Gmail with read-only access. Automatic sync checks for new purchase mail while you are signed in. You can also import a saved .eml file directly.
+With the PurchasePilot Chrome extension enabled, open a receipt or transaction alert in Gmail. Click the green **PurchasePilot** button beside the email subject to import the conversation. Hover over the button to see **Add this conversation to PurchasePilot**.
+
+![Red arrow pointing to the PurchasePilot button beside the Transaction Alert subject in Gmail](screenshots/gmail-import.png)
+
+For automatic import, open **Settings → Gmail & data**, configure a Google Desktop OAuth client, and connect Gmail with read-only access. Automatic sync checks for new purchase mail while you are signed in. You can also import a saved .eml file directly.
 
 ## Spending and budgets
 
